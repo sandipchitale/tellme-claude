@@ -1,0 +1,12 @@
+{
+  "name": "tellme-claude-marketplace",
+  "owner": { "name": "developer" },
+  "plugins": [
+    {
+      "name": "tellme-claude",
+      "source": "./", 
+      "description": "Local development version of claude sidekick plugin",
+      "version": "1.0.0"
+    }
+  ]
+}

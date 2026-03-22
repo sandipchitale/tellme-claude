@@ -1,0 +1,28 @@
+{
+    "hooks": {
+        "UserPromptSubmit": [
+            {
+                "matcher": "*",
+                "hooks": [
+                    {
+                        "name": "tell-me",
+                        "type": "command",
+                        "command": "node ${CLAUDE_PLUGIN_ROOT}/tellme.js"
+                    }
+                ]
+            }
+        ],
+        "Stop": [
+            {
+                "matcher": "*",
+                "hooks": [
+                    {
+                        "name": "tell-me",
+                        "type": "command",
+                        "command": "node ${CLAUDE_PLUGIN_ROOT}/tellme.js"
+                    }
+                ]
+            }
+        ]
+    }
+}
